@@ -48,7 +48,7 @@ public abstract class AbstractAdanosTask extends Task implements RunnableTask<Ab
 
     @Schema(
         title = "Adanos API key",
-        description = "API key sent in the `X-API-Key` request header. Create one at https://adanos.org/register."
+        description = "API key sent in the `X-API-Key` request header. Create one at https://adanos.com/register."
     )
     @NotNull
     @PluginProperty(secret = true, group = "connection")

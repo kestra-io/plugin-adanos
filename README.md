@@ -6,7 +6,7 @@
 
 # Kestra Adanos Plugin
 
-Read-only [Adanos Market Sentiment API](https://adanos.org/) tasks for Kestra workflows. The plugin exposes structured sentiment and attention data for stocks from Reddit, X / FinTwit, financial news, and Polymarket, plus Reddit crypto sentiment.
+Read-only [Adanos Market Sentiment API](https://adanos.com/) tasks for Kestra workflows. The plugin exposes structured sentiment and attention data for stocks from Reddit, X / FinTwit, financial news, and Polymarket, plus Reddit crypto sentiment.
 
 ## Tasks
 
@@ -26,7 +26,7 @@ All tasks support Kestra `FetchType` handling:
 
 ## Authentication
 
-Create an API key at [adanos.org/register](https://adanos.org/register) and store it as a Kestra secret. The plugin sends it only in the `X-API-Key` header and excludes it from task string representations.
+Create an API key at [adanos.com/register](https://adanos.com/register) and store it as a Kestra secret. The plugin sends it only in the `X-API-Key` header and excludes it from task string representations.
 
 ```yaml
 id: adanos_daily_sentiment
@@ -47,7 +47,7 @@ The plugin uses the API's `from` and `to` date parameters. It intentionally does
 
 ## Plans and API documentation
 
-The four core tasks use endpoints available with Free API keys. Adanos applies plan-specific request quotas and date-window limits. See the [API documentation](https://api.adanos.org/docs) and [pricing page](https://adanos.org/pricing) for current limits.
+The four core tasks use endpoints available with Free API keys. Adanos applies plan-specific request quotas and date-window limits. See the [API documentation](https://api.adanos.org/docs) and [pricing page](https://adanos.com/pricing) for current limits.
 
 ## Development
 

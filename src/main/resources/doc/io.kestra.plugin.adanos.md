@@ -4,7 +4,7 @@ Use the Adanos plugin to add market sentiment and attention data to Kestra flows
 
 ## Authentication
 
-Create an API key at [adanos.org/register](https://adanos.org/register), save it as a [Kestra secret](https://kestra.io/docs/concepts/secret), and provide it through the `apiKey` property. The plugin sends the key in the `X-API-Key` header and excludes it from task logs.
+Create an API key at [adanos.com/register](https://adanos.com/register), save it as a [Kestra secret](https://kestra.io/docs/concepts/secret), and provide it through the `apiKey` property. The plugin sends the key in the `X-API-Key` header and excludes it from task logs.
 
 ```yaml
 apiKey: "{{ secret('ADANOS_API_KEY') }}"
